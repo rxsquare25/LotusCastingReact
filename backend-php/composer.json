@@ -1,0 +1,19 @@
+{
+  "name": "chandra-backend-php",
+  "description": "PHP backend converted from apichandra.rxsquare.in",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "firebase/php-jwt": "^6.10",
+    "vlucas/phpdotenv": "^5.6",
+    "phpoffice/phpspreadsheet": "^2.0",
+    "aws/aws-sdk-php": "^3.300",
+    "razorpay/razorpay": "^2.9",
+    "phpmailer/phpmailer": "^6.9"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}

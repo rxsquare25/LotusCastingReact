@@ -1,0 +1,55 @@
+{
+  "productDetail": {
+    "id": 1,
+    "title": "Peak Elegance Diamond Ring",
+    "category": "DIAWOND RINGS",
+    "images": [
+      "/viewProduct/ring1.jpeg",
+      "/viewProduct/ring2.jpeg",
+      "/viewProduct/ring3.jpeg"
+    ],
+    "thumbnails": [
+      "/viewProduct/ring1.jpeg",
+      "/viewProduct/ring2.jpeg",
+      "/viewProduct/ring3.jpeg"
+    ],
+    "price": 50326,
+    "originalPrice": 54734,
+    "discount": 15,
+    "rating": 5,
+    "reviews": 12,
+    "discountText": "Flat 15% off on Diamond Prices",
+    "taxInfo": "MPR* Inclusive of all taxes",
+    "deliveryInfo": "Free delivery available. Available in stores for trial.",
+    "sizeHelperText": "Not sure about your ring size?",
+    "breadcrumb": [
+      { "label": "HOME", "path": "/de" },
+      { "label": "RINGS", "path": "/hero.vue" },
+      { "label": "DIAWOND RINGS", "path": "/rings/diamond" },
+      { "label": "PEAK ELEGANCE DIAWOND RING", "path": "" }
+    ],
+    "sizes": [
+      { "label": "12", "value": "12 (51.8 mm)", "available": true },
+      { "label": "13", "value": "13 (53.1 mm)", "available": false },
+      { "label": "14", "value": "14 (54.4 mm)", "available": true },
+      { "label": "15", "value": "15 (55.7 mm)", "available": false }
+    ],
+    "metals": [
+      { "name": "18K Yellow Gold", "available": true },
+      { "name": "18K White Gold", "available": true },
+      { "name": "18K Rose Gold", "available": true },
+      { "name": "Platinum", "available": true }
+    ],
+    "diamonds": [
+      { "label": "OH-SI", "value": "OH-SI", "available": true },
+      { "label": "VS-SI", "value": "VS-SI", "available": true },
+      { "label": "VVS", "value": "VVS", "available": true },
+      { "label": "IF", "value": "IF", "available": true }
+    ],
+    "buttons": {
+      "addToBag": "Buy",
+      "learnMore": "Learn Now →",
+      "addToEnquiry": "ADD TO ENQUIRY"
+    }
+  }
+}
